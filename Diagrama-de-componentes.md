@@ -1,1 +1,1 @@
-![edu_soft_component_diagram](https://github.com/user-attachments/assets/5cd4ce4c-e352-48d0-a0f3-39dcea71e0e1)
+![diagrama_componentes_final](https://github.com/user-attachments/assets/08a99c00-faf4-4230-84ed-c17389c23fd1)
